@@ -27,7 +27,7 @@ import java.util.Scanner;
 
 public class RagNaif {
     public static void main(String[] args) throws URISyntaxException {
-        String cle = System.getenv("GEMINI_KEY");
+        String cle = System.getenv("GEMINI_API_KEY");
 
         ChatModel model = GoogleAiGeminiChatModel
                 .builder()
